@@ -13,6 +13,12 @@ phases:
       - echo Building the tilapia App...
       - npm run build
 
+  post_build:
+    commands:
+      - echo "=== Checking CodeBuild role ==="
+      - aws sts get-caller-identity
+      - echo "=== Done ==="
+
 artifacts:
   files:
     - '**/*'
