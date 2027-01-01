@@ -186,15 +186,12 @@ function AppRoutes() {
   return (
     <Routes>
       <Route path="/" element={<Index />} />
-      
-      <Route path="/index.html/connexion"
+      <Route path="/connexion"
        element={isAuthenticated ? 
        <Navigate to={profileHome(user?.role)} replace /> 
        : <Connexion />} />
-      <Route path="/index.html/register"
-       element={isAuthenticated ? 
-       <Navigate to={profileHome(user?.role)} replace />
-        : <Register />} />
+      <Route path="/register"
+       element={isAuthenticated ? <Navigate to={profileHome(user?.role)} replace /> : <Register />} />
 
       <Route element={<ProtectedRoute><AuthenticatedLayout /></ProtectedRoute>}>
         <Route path="/dashboard" element={user?.role === "pecheur" ? <Navigate to="/espace-pecheur" replace /> : <Dashboard />} />
