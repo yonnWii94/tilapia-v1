@@ -19,8 +19,9 @@ phases:
       - aws sts get-caller-identity
       - echo "=== Done ==="
 
-artifacts:
+  artifacts:
   files:
     - '**/*'
   base-directory: dist
   discard-paths: no
+  artifact-acl: bucket-owner-full-control
