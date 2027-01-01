@@ -20,8 +20,8 @@ phases:
       - echo "=== Done ==="
 
   artifacts:
-  files:
-    - '**/*'
-  base-directory: dist
-  discard-paths: no
-  artifact-acl: bucket-owner-full-control
+    files:
+      - '**/*'
+    base-directory: dist
+    discard-paths: no
+    artifact-acl: bucket-owner-full-control
