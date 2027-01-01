@@ -315,7 +315,7 @@ function AppRoutes() {
         <Route path="/mon-compte" element={<MonCompte />} />
         <Route path="/reseau-regional/:regionId/3d" element={<Region3D />} />
       </Route>
-
+<Route path="/index.html" element={<Navigate replace to="/"/>} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   );
